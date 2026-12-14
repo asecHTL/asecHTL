@@ -1,7 +1,3 @@
-## Hi there 👋
-
-# 💫 About Me:
-I’m Simon, a student developer focused on writing clean, structured, and maintainable code.<br><br>💻 Technical Focus<br><br>Java & Python development<br><br>Android apps with REST-based backends<br><br>Spring Boot (DTOs, mappers, REST controllers)<br><br>🧠 Approach<br><br>I prioritize clarity, correctness, and practical solutions. Readable code and solid architecture matter more to me than overengineering.
 
 
 ## 🌐 Socials:
